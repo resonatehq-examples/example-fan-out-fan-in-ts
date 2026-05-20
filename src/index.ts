@@ -61,3 +61,5 @@ if (simulateCrash) {
     "\nEmail, SMS, and Slack were NOT re-sent during the push retry.",
   );
 }
+
+resonate.stop();
